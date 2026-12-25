@@ -1,5 +1,7 @@
 # SBR V5 — Smart Gesture Control System
 
+<img src="docs/logo.svg" alt="gesture-ai-system logo" width="120">
+
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.9-green)](https://mediapipe.dev/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.12-red)](https://opencv.org/)
